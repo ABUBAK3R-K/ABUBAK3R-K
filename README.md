@@ -1,67 +1,42 @@
-<!-- HEADER -->
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/winter.png">
+  <img width="100%" src="./assets/winter.gif" alt="Abubaker Kadli — Software Engineering and Applied AI. A red train winds through snowy mountains past a snowman in headphones.">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=200&section=header&text=Abubaker&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Graph%20Neural%20Networks%20%C2%B7%20Recommender%20Systems&descSize=16&descAlignY=58" width="100%" alt="Abubaker" />
+<p align="center">
+  <a href="https://abubak3r.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/abubaker-kadli-4939a72b9/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:abubakerkadli82@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://abubak3r.vercel.app/Abubaker_Kadli_Full_Stack_Resume.pdf">Résumé</a>
+</p>
 
-<a href="https://abubak3r.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Building+recommendation+systems+that+think+in+graphs;ML+lead+%C2%B7+Full-stack+when+it+counts;Turning+research+into+shipped+products" alt="Typing SVG" />
-</a>
+Hey, I’m **Abubaker**. I’m a final-year computer science student based in Bengaluru working on applied ML and backend systems. I like questions you can test against real data. Can a graph reveal a laundering ring? Is it worth pitting a lap early at Monza?
 
-<br/><br/>
+I’m open to **internships and graduate roles** in Bengaluru or remotely from January 2027.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abubak3r.vercel.app-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://abubak3r.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
-[![Resume](https://img.shields.io/badge/Resume-View-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white)](YOUR-RESUME-LINK)
+## Selected projects
 
-</div>
+<img src="./assets/flag.png" width="26" align="middle" alt=""> &nbsp; **[Overtake](https://github.com/ABUBAK3R-K/Overtake)** &nbsp; · &nbsp; `XGBoost` `DuckDB` `FastAPI`
 
-<br/>
+I built an F1 pit strategy simulator. On 14 held-out races, my lap-time model cut mean absolute error from 0.95 to 0.69 seconds compared with a rolling five-lap median.
 
-## ✦ About
+<img src="./assets/graph.png" width="26" align="middle" alt=""> &nbsp; **[RingWatch](https://github.com/ABUBAK3R-K/Razorpay-Buildathon)** &nbsp; · &nbsp; `PyTorch Geometric` `Louvain`
 
-Final-year Computer Science (AI/ML) engineering student in India, focused on **graph-based recommendation systems**. I like work where a model has to hold up outside a notebook, so I pair the ML with a solid backend, a clean interface, and real data.
+A graph neural network flags suspicious transfers, then community detection groups the accounts involved. The pipeline found 40 of 52 eligible laundering rings in simulated transactions, counting partial matches.
 
-```text
-🎓  B.E. Computer Science (AI/ML) · Final year
-🧠  Specialising in GNN-based recommenders
-💼  AI/ML intern · recommendation systems
-🚀  ML lead on team builds · regular at hackathons
-```
+<img src="./assets/helmet.png" width="26" align="middle" alt=""> &nbsp; **[Nirman Mitra](https://github.com/ABUBAK3R-K/NITK-Build-for-Billions)** &nbsp; · &nbsp; `AWS Lambda` `DynamoDB`
 
-<br/>
+Our team built a WhatsApp assistant so construction workers can log workdays with voice notes in Kannada, Hindi or English. We took **first place** in the main track at NITK Surathkal’s Build for Billions and **third** in the Agent37 Challenge at IIT Guwahati.
 
-## ✦ Tech Stack
+<img src="./assets/pin.png" width="26" align="middle" alt=""> &nbsp; **[CityGuide](https://github.com/ABUBAK3R-K/Capstone-Project)** &nbsp; · &nbsp; `PostgreSQL` `PostGIS`
 
-<div align="center">
+How do you recommend places to someone who just arrived? I combined distance and venue descriptions with collaborative filtering, then wrote up the experiments in my [first-author paper](https://github.com/ABUBAK3R-K/Capstone-Project/blob/main/website/CityGuide-Research-Paper.pdf), accepted for publication.
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,postgres,docker,git,react,ts,tailwind,flutter,dart&theme=dark&perline=11" alt="Tech stack" />
+## Beyond the models
 
-</div>
+I also build web apps with **TypeScript, React and Node.js**. At the AITM Coding Club, I led a four-person team building our registration site. For [ArenaX](https://github.com/ABUBAK3R-K/Arena-eXperience), I built a live leaderboard for 200+ players across ten mini-games.
 
-<br/>
-
-<div align="center">
-
-| 🧠 Machine Learning | ⚙️ Backend & Data | 🎨 Frontend & Mobile |
-| :---: | :---: | :---: |
-| PyTorch · scikit-learn<br/>GNNs · Sequence models | FastAPI · PostgreSQL<br/>PostGIS · Supabase | React · TypeScript<br/>Tailwind · Flutter |
-
-</div>
-
-<br/>
-
-## ✦ Currently
-
-- 📚 Going deeper into graph learning for recommendation and risk
-- 🔭 Open to **AI/ML engineering** internships and full-time roles
-
-<br/>
-
-<div align="center">
-
-**Got a graph, a recommender, or a hard dataset? Let's talk.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=110&section=footer" width="100%" alt="" />
-
-</div>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/dusk.png">
+  <img width="100%" src="./assets/dusk.gif" alt="">
+</picture>
