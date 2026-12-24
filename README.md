@@ -7,12 +7,12 @@
   <a href="https://abubak3r.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/abubaker-kadli-4939a72b9/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:abubakerkadli82@gmail.com">Email</a> &nbsp; · &nbsp;
-  <a href="https://abubak3r.vercel.app/Abubaker_Kadli_Full_Stack_Resume.pdf">Résumé</a>
+  <a href="https://abubak3r.vercel.app/Abubaker_Kadli_Primary_Resume.pdf">Résumé</a>
 </p>
 
-Hey, I’m **Abubaker**. I’m a final-year computer science student based in Bengaluru working on applied ML and backend systems. I like questions you can test against real data. Can a graph reveal a laundering ring? Is it worth pitting a lap early at Monza?
+Hey, I’m **Abubaker**. I’m a final-year computer science student working on applied ML and backend systems. I like questions you can test against real data. Can a graph reveal a laundering ring? Is it worth pitting a lap early at Monza?
 
-I’m open to **internships and graduate roles** in Bengaluru or remotely from January 2027.
+I’m open to **internships and graduate roles** in Bengaluru or remotely from 15 January 2027.
 
 ## Selected projects
 
@@ -53,6 +53,14 @@ I also build web apps with **TypeScript, React and Node.js**. At the AITM Coding
   <img width="84" src="./assets/stack/AWS.png" alt="AWS">
   <img width="84" src="./assets/stack/Git.png" alt="Git">
 </p>
+
+## Fun Zone
+
+| [<img src="./assets/shippd.png" width="28" align="middle" alt=""> SHIPPD](https://shippd-pink.vercel.app/) | [<img src="./assets/cricket.png" width="28" align="middle" alt=""> World Cup Draft XI](https://8-0-cwc.vercel.app/) |
+| :--- | :--- |
+| [<img src="./assets/bitcamp-window.png" width="420" alt="Play SHIPPD at Bitcamp">](https://shippd-pink.vercel.app/) | [<img src="./assets/cricket-window.png" width="420" alt="Play World Cup Draft XI">](https://8-0-cwc.vercel.app/) |
+| Make a game in a day. Pick a brief, win over mentors and ship by 6 PM. | Roll a country and year, draft your XI and try to win the World Cup undefeated. |
+| **[Play SHIPPD ↗](https://shippd-pink.vercel.app/)** · [Code](https://github.com/ABUBAK3R-K/SHIPPD) | **[Play Draft XI ↗](https://8-0-cwc.vercel.app/)** · [Code](https://github.com/ABUBAK3R-K/world-cup) |
 
 ## Contributions
 
