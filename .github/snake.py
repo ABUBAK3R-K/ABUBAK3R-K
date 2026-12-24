@@ -101,4 +101,3 @@ durations[-1] = 600
 still.save(assets/'snake.gif', save_all=True, append_images=frames,
            loop=0, duration=durations, disposal=1, optimize=True)
 print(len(days), 'days,',len(active),'active cells covered,',len(frames),'animation steps')
-
