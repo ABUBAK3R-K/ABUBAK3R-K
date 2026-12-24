@@ -36,6 +36,31 @@ How do you recommend places to someone who just arrived? I combined distance and
 
 I also build web apps with **TypeScript, React and Node.js**. At the AITM Coding Club, I led a four-person team building our registration site. For [ArenaX](https://github.com/ABUBAK3R-K/Arena-eXperience), I built a live leaderboard for 200+ players across ten mini-games.
 
+## Tech stack
+
+<p align="center">
+  <img width="84" src="./assets/stack/Python.png" alt="Python">
+  <img width="84" src="./assets/stack/PyTorch.png" alt="PyTorch">
+  <img width="84" src="./assets/stack/NumPy.png" alt="NumPy">
+  <img width="84" src="./assets/stack/FastAPI.png" alt="FastAPI">
+  <img width="84" src="./assets/stack/Postgres.png" alt="PostgreSQL">
+  <img width="84" src="./assets/stack/Docker.png" alt="Docker">
+  <br>
+  <img width="84" src="./assets/stack/TS.png" alt="TypeScript">
+  <img width="84" src="./assets/stack/React.png" alt="React">
+  <img width="84" src="./assets/stack/NextJS.png" alt="Next.js">
+  <img width="84" src="./assets/stack/NodeJS.png" alt="Node.js">
+  <img width="84" src="./assets/stack/AWS.png" alt="AWS">
+  <img width="84" src="./assets/stack/Git.png" alt="Git">
+</p>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/calendar.png">
+  <img width="100%" src="./assets/snake.gif" alt="A red pixel snake eats the blue squares on Abubaker’s GitHub contribution calendar, starting with the most recent weeks.">
+</picture>
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/dusk.png">
   <img width="100%" src="./assets/dusk.gif" alt="">
